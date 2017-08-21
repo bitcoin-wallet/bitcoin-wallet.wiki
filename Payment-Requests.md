@@ -9,7 +9,6 @@ There are five kinds of QR-codes around:
 * BIP21 formatted bitcoin request URIs. In addition to the address, those can also contain the requested amount and an address label.
 * BIP72 formatted bitcoin request URIs. In addition to what BIP21 provides, they contain a link to a BIP70 payment request that can be fetched via HTTP or HTTPS. It basically adds features like multiple payment destinations, an expiration date, a refund address, direct submission of the signed transaction to the payee, and some security by signing the payment request.
 * TBIP75 formatted bitcoin request URIs. In addition to what BIP21 and BIP72 provide, they also contain a hash parameter (h) and additional URI parameters (r parameters) for fetching a payment request from. The hash parameter (h) is a hash of the payment request that is provided by the URI parameters (r parameters), which serves as a trust anchor to the original bitcoin request URI. The additional URI parameters (r parameters) allow for several protocols to be offered in order to fetch the payment request, such as HTTPs and bluetooth, giving options depending on what the payer's device has available.
-* BIP70 formatted payment requests in base43 encoded URIs. This is an experimental format that fits a (moderately sized) payment request into a QR-code, without the need for additional HTTP requests. It is _not_ backwards compatible to BIP21/BIP72/TBIP75. In order to enable this format on the payee side, go to the labs settings and tick "BIP70 for scan-to-pay".
 
 All of these formats except the plain base58-encoded bitcoin address can optionally include a Bluetooth address for sending direct payments in in person situations, in the BIP70/TBIP75 payment request that is fetched. This communication is described in TBIP74 and TBIP75. BIP70/TBIP75 also support sending direct payments to services via HTTP or HTTPS. Direct payments make use of payment messages and payment ACKs as defined in BIP70.
 
@@ -18,7 +17,7 @@ All of these formats except the plain base58-encoded bitcoin address can optiona
 Tap-to-pay means you're tapping another device with your phone. Targets include a phone, tablet, payment terminals, or vending machines owned by the payee. It makes use of Near-Field Communication (NFC), specifically NFC Data Exchange Format (NDEF) messages. Those messages can also be written to a passive tag, although for security concerns it is discouraged to use them for more than just testing.
 
 There are two types of NDEF messages:
-* BIP70 formatted payment request in a mime record. This format transmits a full-size payment request via NFC, without the need for additional HTTP or bluetooth request. As with the BIP70 formatted payment requests in base43 encoded URIs in QR codes, this format is _not_ backwards compatible to BIP21/BIP72/TBIP75.
+* BIP70 formatted payment request in a mime record. This format transmits a full-size payment request via NFC, without the need for additional HTTP or bluetooth request. This format is _not_ backwards compatible to BIP21/BIP72/TBIP75.
 * BIP21/BIP72/TBIP75 formatted bitcoin request URIs stored in a URI record. They work exactly like in the scan-to-pay use case.
 
 All of these formats can optionally include a Bluetooth address in the BIP70/TBIP75 payment request that is fetched, for sending direct payments to, just like with scan-to-pay.
@@ -27,7 +26,6 @@ All of these formats can optionally include a Bluetooth address in the BIP70/TBI
 
 Click-to-pay means you're clicking a link on a web site, e.g. when checking out from a web based shopping cart. It can contain:
 * BIP21, BIP72 and TBIP75 formatted bitcoin request URIs that work exactly like in the scan-to-pay and tap-to-pay use case.
-* BIP70 payment requests in base43 encoded URIs. This is an experimental format that fits a payment request into the HREF of a link, without the need for additional HTTP requests. It is _not_ backwards compatible to BIP21/BIP72/TBIP75.
 
 These formats can optionally include an HTTP or HTTPS address for sending direct payments, just like with scan-to-pay.
 
