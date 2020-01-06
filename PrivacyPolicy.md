@@ -1,7 +1,7 @@
-Requested permissions:
+The Bitcoin Wallet app requests only a bare minimum of permissions:
 
-* **Camera** allows for scanning QR codes. Immediately after parsing the QR code, the image is deleted from memory.
-* **External storage** to be able to keep wallet backups and restore from backups. No other file types are accessed.
-* **Full network access** enables the app to connect to the Bitcoin network and fetch auxillary data like exchange rates.
+* **Camera** allows for scanning QR codes. Immediately after parsing the QR code, the image is deleted from memory. It's okay to _not_ grant this permission. You can still use the app but cannot use scan-to-pay.
+* **NFC** allows for touching other devices and terminals via near-field communication. If you've got NFC disabled, you can still use the app but cannot use tap-to-pay.
+* **Full network access** enables the app to connect to the Bitcoin network and fetch auxillary data like exchange rates. This is required by the app; you cannot use it without.
 
 Bitcoin is decentralized. There is no server that would hold any of your private data.
