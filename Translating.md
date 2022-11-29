@@ -1,6 +1,6 @@
 # Instructions for translators
 
-Translations for all languages except English and German happen in Transifex: https://www.transifex.com/projects/p/bitcoin-wallet/
+Translations for all languages except English and German happen in Transifex: https://www.transifex.com/bitcoin-wallet/bitcoin-wallet/
 
 ### Introduction
 
