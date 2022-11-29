@@ -23,12 +23,12 @@ If you discover references to existing software like Android system software or 
 
 Here is the list of (English) reference files to translate:
 
-  * https://raw.github.com/schildbach/bitcoin-wallet/master/wallet/res/values/strings.xml
-  * https://raw.github.com/schildbach/bitcoin-wallet/master/wallet/res/values/strings_help.xml
-  * https://raw.github.com/schildbach/bitcoin-wallet/master/market/market-description.txt
-  * https://raw.github.com/schildbach/bitcoin-wallet/master/market/market-promo-text.txt
+  * https://raw.github.com/bitcoin-wallet/bitcoin-wallet/master/wallet/res/values/strings.xml
+  * https://raw.github.com/bitcoin-wallet/bitcoin-wallet/master/wallet/res/values/strings_help.xml
+  * https://raw.github.com/bitcoin-wallet/bitcoin-wallet/master/market/market-description.txt
+  * https://raw.github.com/bitcoin-wallet/bitcoin-wallet/master/market/market-promo-text.txt
 
-All translations are renamed using the following pattern, **{lc}** being the two-letter [ISO 639-1](http://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) language code:
+All translations are renamed using the following pattern, **{lc}** being the two-letter [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) language code:
 
   * wallet/res/values-**{lc}**/strings.xml
   * wallet/res/values-**{lc}**/strings_help.xml
